@@ -1,0 +1,19 @@
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# Java class files
+*.class
+
+
+# Build directories (common for Maven/Gradle/IDE builds)
+out/
+build/
+target/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
